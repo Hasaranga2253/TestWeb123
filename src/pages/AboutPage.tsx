@@ -467,7 +467,7 @@ export function AboutPage() {
                 key={member.name}
                 whileHover={{ y: -6 }}
                 transition={{ duration: 0.2 }}
-                className="group mx-auto w-full max-w-[11rem] text-center"
+                className="group mx-auto w-full max-w-[11rem] text-center last:col-span-2 last:col-start-1 sm:last:col-start-2"
               >
                 <div className="relative mx-auto h-28 w-28 overflow-hidden rounded-full border-4 border-white/10 shadow-xl transition duration-300 group-hover:border-aims-gold/70 sm:h-32 sm:w-32">
                   <img

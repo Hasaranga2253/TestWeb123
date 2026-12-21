@@ -13,7 +13,7 @@ import profUdithImage from '../assets/images/Prof.Udith.png';
 import profPrathibaImage from '../assets/images/Prof.Prathiba.png';
 import profWaidyasekaraImage from '../assets/images/Waidyasekara.png';
 import profSamathImage from '../assets/images/Prof.Samath.png';
-import profJagathImage from '../assets/images/Prf.Jagath.png';
+import profKennedyImage from '../assets/images/Prof Kennedy Gunawardana.jpeg';
 import drGodwinImage from '../assets/images/Dr.Godvin.png';
 import mrUpulImage from '../assets/images/Mr.Upul.png';
 import drSanjeewaImage from '../assets/images/Dr.Sanjeewa.png';
@@ -25,6 +25,7 @@ import msChandrikaImage from '../assets/images/Dr.Chandrika.png';
 import mrKanishkaImage from '../assets/images/Mr.Kanishka.png';
 import drNeilImage from '../assets/images/Dr.Neil.png';
 import ctaImage from '../assets/images/about2.2.jpeg';
+import drChandanaImage from '../assets/images/Dr. Chandana L. Aluthgama.jpeg';
 import type {
   AboutPageContent,
   AboutStat,
@@ -180,11 +181,6 @@ export const boardGovernanceMembers: BoardGovernanceMember[] = [
     imageAlt: 'Prof. (Dr.) Samath Darmarathne.',
   },
 
-  {
-    name: 'Prof. Jagath Edirisinghe',
-    image: profJagathImage,
-    imageAlt: 'Prof. Jagath Edirisinghe.',
-  },
 
   {
     name: 'Dr. Neil Bogahalande',
@@ -220,6 +216,18 @@ export const boardGovernanceMembers: BoardGovernanceMember[] = [
     name: 'Mr. Kanishka Manchanayake',
     image: mrKanishkaImage,
     imageAlt: 'Mr. Kanishka Manchanayake.',
+  },
+
+  {
+    name: 'Prof. Kennedy Gunawardana',
+    image: profKennedyImage,
+    imageAlt: 'Prof. Kennedy Gunawardana.',
+  },
+
+  {
+    name: 'Dr. Chandana L. Aluthgama',
+    image: drChandanaImage,
+    imageAlt: 'Dr. Chandana L. Aluthgama.',
   },
 ];
 
